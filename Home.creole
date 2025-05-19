@@ -1,0 +1,12 @@
+Welcome to the LiDAR wiki!
+LiDAR
+
+Del inglés "Light Detection And Ranging", es un tipo de sensor que utiliza rayos de luz para medir distancias y movimientos en un entorno, en tiempo real y con una alta precisión. [1] 
+
+Un láser emite pulsos de luz infrarroja o verde que viajan a la velocidad de la luz (3×10^8 m/s)
+
+Al chocar con objetos, los pulsos se reflejan y regresan al sensor LiDAR
+El tiempo de viaje del pulso (Δt) se utiliza para calcular la distancia mediante:
+
+![Distancia](https://github.com/user-attachments/assets/d4be5e65-58ac-48f9-982f-d182247294f1)
+
